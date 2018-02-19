@@ -4,8 +4,8 @@ Kartikeya Shukla:
 
 Ryan Kittleson:
 
-Vighnesh Iyer:
+Vighnesh Iyer: **Reviewer**
 
 Joseph Reimer: Additions to the Dashboard Page (Will handle most of the usability for the project, requires more than a single role)
 
-Brian Doyle:
+Brian Doyle: **Reviewer**
