@@ -6,6 +6,6 @@ Ryan Kittleson:
 
 Vighnesh Iyer:
 
-Joseph Reimer:
+Joseph Reimer: Additions to the Dashboard Page (Will handle most of the usability for the project, requires more than a single role)
 
 Brian Doyle:
