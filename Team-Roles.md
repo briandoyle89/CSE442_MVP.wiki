@@ -1,11 +1,9 @@
-_Please Update With Your Current Roles_
-
-Kartikeya Shukla: Backend Engineer
+Kartikeya Shukla: Code Reviewer and Ui/UX Designer - Responsible for file validation.
 
 Ryan Kittleson: HTML/CSS Designer
 
-Vighnesh Iyer: **Reviewer** Debugging and Setup
+Vighnesh Iyer: Front End Developer - Responsible for the main dashboard.
 
-Joseph Reimer: Additions to the Dashboard Page (Will handle most of the usability for the project, requires more than a single role)
+Joseph Reimer: Tester and Team Manager
 
-Brian Doyle: **Reviewer** Full Stack Developer
+Brian Doyle: Full Stack Developer(Data Engineer)
