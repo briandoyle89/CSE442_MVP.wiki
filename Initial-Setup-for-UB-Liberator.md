@@ -1,6 +1,6 @@
-Developer Documentation for UB Liberator
+# Developer Documentation for UB Liberator
 
-Required Downloads to Work On Project (Steps to follow):
+## Required Downloads to Work On Project (Steps to follow):
 
 Python
 Pip
@@ -9,11 +9,11 @@ PostgreSQL
 Django
 Bcrypt
 
-Django Installation Tutorial
+## Django Installation Tutorial
 
 Walking through this tutorial will help guide very well through some initial setup required to work on this project, UB Liberator. By the end of this, Python, Pip, and Django should all be downloaded properly.
 
-VERY ROUGH OVERVIEW
+## VERY ROUGH OVERVIEW
 Installing Python (Should come with Pip)
 Python as PATH
 Use command “$pip install Django”
@@ -37,7 +37,7 @@ Run command in pycharm terminal
 A superuser for the admin site can be created with:
 "$python manage.py createsuperuser"
 
-To locally access the site:
+## To locally access the site:
 “$python manage.py runserver”
 (This will show the address http://127.0.0.1:8000/)
 (or http://127.0.0.1:8000/admin for the admin page)
