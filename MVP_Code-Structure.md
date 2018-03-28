@@ -10,7 +10,7 @@ Course_view shows the course clicked on. Remember that a view gathers all necess
 a page and then renders it to html. For example, my_uploads looks like: 
 
 
-def my_uploads(request):
+`def my_uploads(request):
     this_user = request.user
     files = file.objects.all()
     file_list = []
@@ -21,7 +21,7 @@ def my_uploads(request):
             print(file_object)
             file_list.append(file_object)
 
-    return render(request, 'project/myuploads.html', {'file_list': file_list})
+    return render(request, 'project/myuploads.html', {'file_list': file_list})`
 
 
 What this mean is that we gather all files uploaded by this_user, (the logged in user,) and put
