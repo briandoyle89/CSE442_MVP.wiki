@@ -27,4 +27,17 @@ What this mean is that we gather all files uploaded by this_user, (the logged in
 them into file_list, which gets passed to myuploads.html. in myuploads.html, they populate the
 page in the loop:
 
+`{% for file in file_list %}
+<div id="course_div" style="height:100px; width: 300px; margin: 10px">
+<form action="{% url 'download' file_chosen=file.file_link %}">
+<p>{{ file.file_name }}</p>
+<button>
+Re-Download this File
+</button>
+</form>
+</div>
+{% endfor %}`
+
+
+
 
