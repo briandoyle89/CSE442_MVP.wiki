@@ -8,8 +8,7 @@ project/static/project/css.
 Most views have common sense names. Course_list is the dashboard of all courses.
 Course_view shows the course clicked on. Remember that a view gathers all necessary data for
 a page and then renders it to html. For example, my_uploads looks like: 
-`@login_required
-def my_uploads(request):
+`def my_uploads(request):
     this_user = request.user
     files = file.objects.all()
     file_list = []
@@ -20,7 +19,8 @@ def my_uploads(request):
             print(file_object)
             file_list.append(file_object)
 
-    return render(request, 'project/myuploads.html', {'file_list': file_list})`
+    return render(request, 'project/myuploads.html', {'file_list': file_list})
+`
 
 What this mean is that we gather all files uploaded by this_user, (the logged in user,) and put
 them into file_list, which gets passed to myuploads.html. in myuploads.html, they populate the
