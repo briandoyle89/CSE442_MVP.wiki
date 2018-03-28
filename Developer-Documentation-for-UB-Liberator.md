@@ -11,7 +11,7 @@ Bcrypt
 
 Django Installation Tutorial
 
-Walking through this tutorial will help guide very well through some initial setup required to work on this project, UB Liberator. 
+Walking through this tutorial will help guide very well through some initial setup required to work on this project, UB Liberator. By the end of this, Python, Pip, and Django should all be downloaded properly.
 
 VERY ROUGH OVERVIEW
 Installing Python (Should come with Pip)
@@ -33,7 +33,20 @@ Connect the PostgreSQL server to Pycharm, update drivers.
 Run command in pycharm terminal 
 “$python manage.py makemigrations”
 “$python manage.py migrate”
-“$python manage.py runserver”
 
-Open browser to address showed in Pycharm terminal.
+A superuser for the admin site can be created with:
+"$python manage.py createsuperuser"
+
+To locally access the site:
+“$python manage.py runserver”
+(This will show the address http://127.0.0.1:8000/)
+(or http://127.0.0.1:8000/admin for the admin page)
+
+Open browser to address shown in Pycharm terminal.
 Make sure to create an account first.
+
+Create a couple of courses in the panel for it.
+
+Files should then be able to be uploaded and downloaded.
+
+__
