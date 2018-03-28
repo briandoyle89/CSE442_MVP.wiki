@@ -41,6 +41,19 @@ _{% endfor %}_
 
 
 
+We go through the passed in file_list and create a div that has the file name and the download
+link if you wanted to re-download a file for whatever reason. The {% %} uses python in the html
+page.
+Models are the complex datatypes, as you see about in “file.objects.all()” In this case, file is:
+
+`class file(models.Model):
+file_name = models.CharField(blank=True, max_length=60)
+username = models.ForeignKey(User, on_delete=CASCADE, null=True, blank=True)
+course = models.ForeignKey(course, on_delete=CASCADE, null=True, blank=True)
+file_link = models.FileField(upload_to='documents/')`
+
+The file_name is the name, username is the user who uploaded, which we sorted by above, the
+course is the course it is in, and the file_link is the download link.
 
 
 
