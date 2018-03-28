@@ -29,7 +29,7 @@ Download PostgreSQL, create a database and user-
 5.	GRANT ALL PRIVILEGES ON DATABASE cse442project TO cse442; GRANT ALL PRIVILEGES ON SCHEMA public TO cse442; will grant the necessary permissions to our user.
 
 
-Connect to PostgreSQL server to Pycharm, update drivers. 
+Connect the PostgreSQL server to Pycharm, update drivers. 
 Run command in pycharm terminal 
 “$python manage.py makemigrations”
 “$python manage.py migrate”
