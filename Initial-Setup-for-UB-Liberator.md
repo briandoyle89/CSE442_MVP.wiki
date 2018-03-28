@@ -13,7 +13,7 @@ Bcrypt
 
 Walking through this tutorial will help guide very well through some initial setup required to work on this project, UB Liberator. By the end of this, Python, Pip, and Django should all be downloaded properly.
 
-## VERY ROUGH OVERVIEW
+## ROUGH OVERVIEW of Installation/Setup
 Installing Python (Should come with Pip)
 Python as PATH
 Use command “$pip install Django”
