@@ -1,4 +1,4 @@
 
 
-All teammates will be working around the full stack, however, we will all have our own specializations.
+The home page for the wiki of UB_Liberator, by team bits_please.
 
