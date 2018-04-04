@@ -1,6 +1,6 @@
 Kartikeya Shukla: Code Reviewer and Ui/UX Designer - Responsible for file validation.
 
-Ryan Kittleson: Full Stack Developer
+Ryan Kittleson: Full Stack Developer(Video and Media)
 
 Vighnesh Iyer: Front End Developer - Responsible for the main dashboard.
 
